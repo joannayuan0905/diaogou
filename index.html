@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>〈吊鉤〉</title>
+  </head>
+  <body>
+    <main id="app">
+      <div id="stage">
+        <canvas id="screen" width="320" height="180"></canvas>
+        <div id="hover" aria-live="polite"></div>
+        <section id="title">
+          <h1>〈吊鉤〉</h1>
+          <p class="sub">簽到簿上每晚都多一行他自己的簽名，時間永遠是 03:17。</p>
+          <button id="start" type="button">開始值夜</button>
+          <p class="note">本作涉及職災死亡與罪疚。沒有突然的驚嚇。<br />點擊場景調查；點道具拿在手上，再點場景或其他道具使用。</p>
+        </section>
+        <section id="card" hidden><h2></h2><p></p><small>（點一下繼續）</small></section>
+        <section id="ending" hidden>
+          <h2></h2>
+          <div class="ending-body"></div>
+          <div class="ending-actions">
+            <button id="retry" type="button">回到天亮之前</button>
+            <button id="restart" type="button">從頭開始</button>
+          </div>
+        </section>
+      </div>
+      <div id="msg"><p id="msg-text"></p><span id="msg-more" hidden>▼</span></div>
+      <div id="bar">
+        <span id="where"></span>
+        <ul id="inv-list"></ul>
+        <span id="sel"></span>
+        <button id="mute" type="button">聲音：開</button>
+      </div>
+    </main>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
